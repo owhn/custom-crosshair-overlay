@@ -1,0 +1,35 @@
+# Build output (make / build.bat / CMake)
+build/
+out/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*.exe
+*.o
+*.obj
+*.res
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.map
+
+# Runtime data created next to the .exe (personal settings and crosshairs)
+crosshair.ini
+crosshairs/
+
+# Editors, IDEs, tools
+.vs/
+.vscode/
+.idea/
+.claude/
+*.user
+*.suo
+*.swp
+*~
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
