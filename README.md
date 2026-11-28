@@ -2,6 +2,9 @@
 
 Crosshair overlay for Windows 10/11. It's a single ~320 KB `.exe`, written in pure Win32 and WIC, with no external DLLs.
 
+Direct link to pre-release : https://github.com/owhn/custom-crosshair-overlay/releases
+
+
 - The image is shown **at its native size, pixel for pixel**, centered on the game area.
 - **One profile per `.exe`**, like RTSS: the crosshair **shows up automatically when the game is launched and hides when it closes**. The global ON/OFF hotkey can show or hide it at any time.
 - A built-in **crosshair library with previews** lets you switch crosshairs in one click (from the General tab, or from the tray icon menu while playing).
