@@ -5,6 +5,7 @@ set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 add_executable(CrosshairOverlay WIN32 src/main.cpp src/image.cpp src/app.rc)
+set_target_properties(CrosshairOverlay PROPERTIES OUTPUT_NAME customCrosshairOverlay)
 target_compile_definitions(CrosshairOverlay PRIVATE UNICODE _UNICODE)
 target_link_libraries(CrosshairOverlay PRIVATE comctl32 comdlg32 shell32 ole32 windowscodecs uuid gdi32 user32)
 
